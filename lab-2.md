@@ -12,3 +12,7 @@ i have made a video of lab assignment 2 which i uploaded on [youtube](https://yo
 ![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%202/Document/main_page.PNG)
 ![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%202/Document/menu.PNG)
 ![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%202/Document/mycontact.PNG)
+![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%202/Document/youtube.PNG)
+![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%202/Document/html5_video_img.PNG)
+![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%202/Document/login_jslint.PNG)
+![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%202/Document/jslint_reg.PNG)
