@@ -23,11 +23,18 @@ this is zoom version of wireframe of home page
 ## web-pages
 ***
 ### login page
+In this page user can sing in using there created account or use Gmail account to sing in the account.
 ![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%203/Document/login.PNG)
+Once you click on Gmail sing in a popup window will open and ask for gmail email id and password.
+![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%203/Document/google_sign_in.PNG)
 ### home page
+once you sing in using your Gmail account you will be redirected to home page.
 ![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%203/Document/home_page_menu.PNG)
 ### my work
+you will need to scroll down to get to my work section.there you can search for videos on youtube you will be able to get 9 video from youtube based upon your keyword and if you have selected a language you will also see the translation of that word in the selected language.
 ![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%203/Document/search_video.PNG)
+***
 ![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%203/Document/youtube_search_trans.PNG)
+***
 ![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%203/Document/videos.PNG)
-
+***
