@@ -40,7 +40,7 @@ This are some output of speech to text.
 ***
 ![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%204/Document/name.jpeg)
 ***
-![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%204/Document/nameas.jpeg)
+![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%204/Document/nameans.jpeg)
 ## Description
 ***
 this is a app using which user can convert speech to text. for that purpose i am using google api for converting speech to text.
