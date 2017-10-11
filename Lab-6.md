@@ -2,6 +2,8 @@
 [Document](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/tree/master/Lab%206/Document)
 <br>
 [Scource](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/tree/master/Lab%206/Scource/lab6)
+<br>
+[youtube video link](https://youtu.be/HmcObZuYgcM)
 # home page
 
 it will show main page with world news by using https://www.reddit.com/ api.
