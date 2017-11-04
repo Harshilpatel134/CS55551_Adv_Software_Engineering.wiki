@@ -8,6 +8,7 @@
 ## smart watch app
 i am creating an smart watch app in which i have used a rest api of google knowledge graph.here u can search for any thing
 and you will get the google knowledge graph for that search.
+***
 ![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%2010/Document/watch.PNG)
 ***
 ## output
