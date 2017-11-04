@@ -16,6 +16,8 @@ and you will get the google knowledge graph for that search.
 # part 2 heroku 
 for this part i am using lab 9 and deploying it on the heroku server.
 ***
+## main page running on heroku
 ![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%2010/Document/Capture1.PNG)
 ***
+## mongodb 
 ![](https://github.com/Harshilpatel134/CS55551_Adv_Software_Engineering/blob/master/Lab%2010/Document/databse.PNG)
